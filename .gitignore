@@ -1,0 +1,26 @@
+# Python
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter / notebooks checkpoints
+.ipynb_checkpoints/
+
+# Data and local artifacts
+*.csv.tmp
+*.parquet
+*.delta
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

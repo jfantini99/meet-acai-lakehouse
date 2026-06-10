@@ -1,0 +1,16 @@
+id_produto,nome,categoria,preco_venda,custo_unitario
+P001,Açaí 300ml,Açaí,9.9,4.2
+P002,Açaí 500ml,Açaí,13.5,5.8
+P003,Açaí 700ml,Açaí,17.9,7.6
+P004,Barca de Açaí 1L,Açaí,24.9,10.5
+P005,"Barca de Açaí 1,5L",Açaí,34.9,14.9
+P006,Açaí com Granola,Açaí,15.9,6.8
+P007,Granola,Complemento,4.5,1.8
+P008,Leite Condensado,Complemento,3.0,1.1
+P009,Morango,Complemento,3.5,1.4
+P010,Banana,Complemento,3.0,1.1
+P011,Paçoca,Complemento,2.8,1.0
+P012,Chocolate,Complemento,3.2,1.2
+P013,Mel,Complemento,4.0,1.5
+P014,Copinho 300ml,Embalagem,1.5,0.6
+P015,Canudo,Embalagem,0.5,0.18
